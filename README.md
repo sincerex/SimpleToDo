@@ -1,51 +1,47 @@
-# Project 1 - SimpleToDo
-SimpleToDo is an android app that allows building a todo list and basic todo items management functionality including adding new items, editing and deleting an existing item.
+# SimpleToDo
 
-Submitted by: Unique Cole
+A native Android task management application developed as part of the CodePath Android Development program in 2021.
 
-Time spent: 72 hours spent in total
+## Overview
 
-## User Stories
+SimpleToDo explores mobile application development, task management, user interface design, and persistent local data storage.
 
-The following **required** functionality is completed:
+## Technologies
 
-* [x] User can **view a list of todo items**
-* [ ] User can **successfully add and remove items** from the todo list
-* [x] User's **list of items persisted** upon modification and and retrieved properly on app restart
+- Kotlin
+- Java
+- Android SDK
+- Android Studio
+- Gradle
 
-The following **optional** features are implemented:
+## Features
 
-* [ ] User can **tap a todo item in the list and bring up an edit screen for the todo item** and then have any changes to the text reflected in the todo list
+- Display a list of tasks
+- Persist task data across application restarts
 
-The following **additional** features are implemented:
+## Development Goals
 
-* [ ] List anything else that you can get done to improve the app functionality!
+- Task creation and removal
+- Editing existing tasks
+- Improved user experience
 
-## Video Walkthrough
+## Application Demo
 
-Here's a walkthrough of implemented user stories:
+![Application Demo](Screen%20Recording%202021-09-18%20at%208.51.26%20PM.gif)
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+## Getting Started
 
-GIF created with [LiceCap](http://www.cockos.com/licecap/).
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Sync the Gradle dependencies.
+4. Run the application using an Android emulator or compatible device.
 
-## Notes
+## Project Background
 
-Describe any challenges encountered while building the app.
+Developed in September 2021 as part of my early experience in Android software development through CodePath.
 
-## License
+## Developer
 
-    Copyright [yyyy] [name of copyright owner]
+**Unique Cole**
 
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-        http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
-   
+[GitHub](https://github.com/sincerex) | [LinkedIn](https://www.linkedin.com/in/unique-cole-aa8ab1192/)
